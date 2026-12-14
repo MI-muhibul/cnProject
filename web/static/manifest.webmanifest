@@ -1,0 +1,16 @@
+{
+  "name": "TCP Messenger",
+  "short_name": "TCP Chat",
+  "description": "Computer Network Lab multi-device raw-TCP chat",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F4ED",
+  "theme_color": "#111110",
+  "icons": [
+    {
+      "src": "/static/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

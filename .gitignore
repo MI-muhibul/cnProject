@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+data/
+.playwright-mcp/
+.pytest_cache/
+*.zip
+.DS_Store
+Thumbs.db
